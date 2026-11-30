@@ -1,0 +1,1 @@
+{"description":"One word to replace Monday: Primeday","engines":{"node":">=22.18"},"license":"MIT","name":"one-word-for-monday-01","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
